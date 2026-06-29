@@ -1,0 +1,6 @@
+symbol,initial_capital,final_portfolio_value,total_pnl,pnl_percentage,trades_count
+RELIANCE,100000.0,23244.8,-76755.2,-76.7552,18
+TCS,100000.0,17018.0,-82982.0,-82.982,26
+INFY,100000.0,16231.6,-83768.4,-83.7684,18
+WIPRO,100000.0,12886.5,-87113.5,-87.1135,16
+HDFC,100000.0,9912.6,-90087.4,-90.0874,10
